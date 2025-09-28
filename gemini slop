@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font family -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Light gray background */
+        }
+        .section-padding {
+            padding: 4rem 1rem;
+        }
+        /* Custom scroll behavior for smooth navigation */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <a href="#hero" class="text-2xl font-bold text-indigo-600 hover:text-indigo-800 transition duration-300 rounded-lg p-2">
+                Aidan Kleinhenz
+            </a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#about" class="text-gray-600 hover:text-indigo-600 font-medium transition duration-300 p-2 rounded-lg">About</a>
+                <a href="#projects" class="text-gray-600 hover:text-indigo-600 font-medium transition duration-300 p-2 rounded-lg">Projects</a>
+                <a href="#contact" class="text-gray-600 hover:text-indigo-600 font-medium transition duration-300 p-2 rounded-lg">Contact</a>
+            </nav>
+            <!-- Mobile Menu Button (Hamburger) -->
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-lg text-gray-500 hover:text-indigo-600 transition duration-300 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <a href="#about" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 transition duration-300">About</a>
+            <a href="#projects" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 transition duration-300">Projects</a>
+            <a href="#contact" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 transition duration-300">Contact</a>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto">
+        
+        <!-- 1. Hero / About Section -->
+        <section id="about" class="section-padding py-20 md:py-32 flex flex-col md:flex-row items-center justify-center space-y-10 md:space-y-0 md:space-x-12 bg-white rounded-xl shadow-lg m-4 lg:m-8">
+            <div class="w-full md:w-1/2 text-center md:text-left">
+                <p class="text-xl text-indigo-600 font-semibold mb-2">Hello, I'm</p>
+                <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-4">
+                    Aidan Kleinhenz
+                </h1>
+                <h2 class="text-2xl text-gray-600 font-light mb-6">
+                    A <span class="text-indigo-600 font-medium">Digital Artist</span> and <span class="text-indigo-600 font-medium">Web Designer</span> based in City.
+                </h2>
+                <p class="text-gray-600 mb-8 max-w-lg mx-auto md:mx-0">
+                    I specialize in creating engaging user experiences and visually stunning digital assets. My passion lies in blending creative design with functional technology to bring innovative ideas to life.
+                </p>
+                <a href="#projects" class="inline-block px-8 py-3 bg-indigo-600 text-white font-semibold rounded-full shadow-lg hover:bg-indigo-700 transition duration-300 transform hover:scale-105">
+                    View My Work
+                </a>
+            </div>
+            <!-- Placeholder Image/Avatar -->
+            <div class="w-48 h-48 md:w-64 md:h-64 flex-shrink-0 bg-gray-200 rounded-full overflow-hidden shadow-xl ring-4 ring-indigo-300">
+                <img 
+                    src="https://placehold.co/256x256/a78bfa/ffffff?text=Avatar" 
+                    alt="Jane Doe Profile Avatar" 
+                    class="w-full h-full object-cover"
+                    onerror="this.onerror=null; this.src='https://placehold.co/256x256/a78bfa/ffffff?text=Avatar';"
+                >
+            </div>
+        </section>
+
+        <!-- 2. Projects Section -->
+        <section id="projects" class="section-padding bg-gray-50 rounded-xl m-4 lg:m-8 mt-12 shadow-lg">
+            <div class="text-center mb-12">
+                <span class="text-sm font-semibold uppercase text-indigo-600 tracking-wider">My Portfolio</span>
+                <h2 class="text-4xl font-bold mt-2">Recent Projects</h2>
+                <p class="text-gray-500 mt-4 max-w-2xl mx-auto">
+                    A selection of my best work demonstrating a variety of skills in design and development.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                
+                <!-- Project Card 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-xl transform hover:-translate-y-1">
+                    <img 
+                        src="https://placehold.co/600x400/1e293b/ffffff?text=Project+One" 
+                        alt="Project One Thumbnail" 
+                        class="w-full h-48 object-cover"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x400/1e293b/ffffff?text=Project+One';"
+                    >
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">E-commerce Redesign</h3>
+                        <p class="text-gray-600 mb-4 text-sm">
+                            A complete overhaul of an existing online store focusing on improved mobile user flow and checkout conversion.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs font-medium bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full">UX/UI</span>
+                            <span class="text-xs font-medium bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full">Figma</span>
+                            <span class="text-xs font-medium bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full">Tailwind</span>
+                        </div>
+                        <a href="#" class="text-indigo-600 font-semibold hover:text-indigo-800 transition duration-300 flex items-center">
+                            View Case Study 
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-xl transform hover:-translate-y-1">
+                    <img 
+                        src="https://placehold.co/600x400/1e293b/ffffff?text=Project+Two" 
+                        alt="Project Two Thumbnail" 
+                        class="w-full h-48 object-cover"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x400/1e293b/ffffff?text=Project+Two';"
+                    >
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Mobile Game Assets</h3>
+                        <p class="text-gray-600 mb-4 text-sm">
+                            Created character art, environments, and promotional graphics for a casual mobile puzzle game.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs font-medium bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full">Art</span>
+                            <span class="text-xs font-medium bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full">Photoshop</span>
+                            <span class="text-xs font-medium bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full">Animation</span>
+                        </div>
+                        <a href="#" class="text-indigo-600 font-semibold hover:text-indigo-800 transition duration-300 flex items-center">
+                            View Gallery
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-xl transform hover:-translate-y-1">
+                    <img 
+                        src="https://placehold.co/600x400/1e293b/ffffff?text=Project+Three" 
+                        alt="Project Three Thumbnail" 
+                        class="w-full h-48 object-cover"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x400/1e293b/ffffff?text=Project+Three';"
+                    >
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Data Visualization Dashboard</h3>
+                        <p class="text-gray-600 mb-4 text-sm">
+                            Developed an interactive dashboard to display complex financial data using D3.js and a modern interface.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs font-medium bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full">Frontend</span>
+                            <span class="text-xs font-medium bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full">D3.js</span>
+                            <span class="text-xs font-medium bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full">React</span>
+                        </div>
+                        <a href="#" class="text-indigo-600 font-semibold hover:text-indigo-800 transition duration-300 flex items-center">
+                            View Live Demo
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Contact Section -->
+        <section id="contact" class="section-padding bg-white rounded-xl m-4 lg:m-8 mt-12 shadow-lg">
+            <div class="text-center mb-10">
+                <span class="text-sm font-semibold uppercase text-indigo-600 tracking-wider">Get in Touch</span>
+                <h2 class="text-4xl font-bold mt-2">Let's build something great.</h2>
+                <p class="text-gray-500 mt-4 max-w-2xl mx-auto">
+                    Whether you have a project in mind or just want to say hi, feel free to reach out. I'm always open to new opportunities.
+                </p>
+            </div>
+
+            <div class="max-w-lg mx-auto p-6 bg-gray-50 rounded-xl shadow-inner">
+                <form action="mailto:your.email@example.com" method="post" enctype="text/plain" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Smith" 
+                               class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500 transition duration-300">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="john.smith@example.com"
+                               class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500 transition duration-300">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                        <textarea id="message" name="message" rows="4" required placeholder="Tell me about your project..."
+                                  class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500 transition duration-300"></textarea>
+                    </div>
+                    <div>
+                        <button type="submit" 
+                                class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-md text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition duration-300 transform hover:scale-[1.01]">
+                            Send Message
+                        </button>
+                    </div>
+                </form>
+            </div>
+            
+            <div class="mt-8 text-center text-gray-500 space-y-2">
+                <p>Alternatively, reach me at:</p>
+                <p class="text-lg font-medium text-indigo-600">your.email@example.com</p>
+                <!-- Social Links Placeholder -->
+                <div class="flex justify-center space-x-6 mt-4">
+                    <a href="#" class="text-gray-400 hover:text-indigo-600 transition duration-300" aria-label="LinkedIn">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM4 9h4v12H4zM6 4.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3z"></path></svg>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-indigo-600 transition duration-300" aria-label="GitHub">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.418 2.868 8.136 6.83 9.489.5.092.682-.217.682-.483 0-.237-.008-.884-.012-1.748-2.784.605-3.371-1.341-3.371-1.341-.456-1.159-1.111-1.465-1.111-1.465-.909-.62.067-.607.067-.607 1.006.07 1.531 1.032 1.531 1.032.894 1.537 2.348 1.092 2.912.836.091-.647.352-1.09.64-1.34-2.225-.252-4.556-1.113-4.556-4.949 0-1.091.39-1.984 1.029-2.678-.103-.252-.446-1.266.098-2.636 0 0 .84-.268 2.75 1.025.795-.221 1.644-.332 2.493-.335.848.003 1.698.114 2.493.335 1.909-1.293 2.748-1.025 2.748-1.025.542 1.37.199 2.384.098 2.636.64.694 1.028 1.587 1.028 2.678 0 3.843-2.333 4.693-4.562 4.945.358.307.683.915.683 1.846 0 1.334-.012 2.41-.012 2.737 0 .267.18.58.688.487C19.14 20.142 22 16.425 22 12.017 22 6.484 17.523 2 12 2z" clip-rule="evenodd"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white mt-12">
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-sm text-gray-400">&copy; <span id="current-year"></span> Aidan Kleinhenz. All rights reserved.</p>
+            <p class="text-xs text-gray-500 mt-2">Built with HTML and Tailwind CSS.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu and Footer Year -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const navLinks = mobileMenu.querySelectorAll('a');
+            
+            // Toggle mobile menu visibility
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Close mobile menu when a link is clicked
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // Set current year in the footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+</html>
